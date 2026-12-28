@@ -13,7 +13,7 @@
 
 **Try the application here:**
 
-[GenAI Document Q&A Assistant](https://YOUR-APP-NAME.streamlit.app/)
+[GenAI Document Q&A Assistant](https://genai-document-app.streamlit.app/)
 
 ---
 
